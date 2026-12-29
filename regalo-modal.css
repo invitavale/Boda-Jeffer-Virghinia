@@ -173,14 +173,7 @@
 .rg-hidden { display: none !important; }
 
 /* Código de vestimenta: imagen flotante */
-.rg-dress {
-    max-width: 480px;
-    padding: 0;
-    overflow: hidden;
-    background: #fff;
-}
-.rg-dress img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
+.rg-dress { max-width: 460px; padding: 30px 18px 22px; background: #FFFBF4; }
+.rg-dress img { display: block; width: 100%; height: auto; }
+.rg-dress h3 { margin: 18px 0 0; font: 400 34px/1.1 Imperial, cursive; color: #7a3e22; }
+.rg-dress h3 + p { margin: 2px 0 10px; font-size: 16px; }

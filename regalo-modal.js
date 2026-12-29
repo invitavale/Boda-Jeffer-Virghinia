@@ -91,15 +91,19 @@
     window.openGiftModal = openGiftModal;
     window.closeGiftModal = closeGiftModal;
     /* ----- Código de vestimenta (imagen flotante) ----- */
-    const DRESS_IMG = 'codigo-vestimenta.jpg';
-
     function buildDress() {
         if (document.getElementById('rgDressOverlay')) return;
         document.body.insertAdjacentHTML('beforeend',
             '<div id="rgDressOverlay" class="rg-overlay" role="dialog" aria-modal="true" aria-label="Código de vestimenta">' +
               '<div class="rg-sheet rg-dress">' +
                 '<button type="button" class="rg-close" aria-label="Cerrar">&times;</button>' +
-                '<img src="' + DRESS_IMG + '" alt="Código de vestimenta: atuendo formal en tonos rosa palo, beige, verde salvia y marrón. El color blanco es exclusivo de la novia." loading="lazy">' +
+                '<div class="rg-title">Sugerencias</div>' +
+                '<p class="rg-sub">Formal, en cualquier color pastel</p>' +
+                '<h3>Damas</h3><p>Vestido de noche o de cóctel, largo o midi</p>' +
+                '<img src="vestimenta-mujeres.webp?v=1" alt="Ejemplos para damas: vestidos formales en celeste, rosa, menta, lila y amarillo pastel">' +
+                '<h3>Caballeros</h3><p>Traje claro, con o sin corbata</p>' +
+                '<img src="vestimenta-hombres.webp?v=1" alt="Ejemplos para caballeros: trajes en celeste, crema, menta, rosa y gris claro">' +
+                '<p class="rg-note">El blanco es solo para la novia</p>' +
               '</div>' +
             '</div>');
         const o = document.getElementById('rgDressOverlay');

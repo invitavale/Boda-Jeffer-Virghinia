@@ -127,3 +127,6 @@ img{display:block;max-width:none}button{font:inherit;color:inherit;border:0;back
 .ver{padding:calc(var(--u)*2.4) calc(var(--u)*5) calc(var(--u)*5);text-align:center}
 .ver p{font-style:italic;font-size:calc(var(--u)*2.3);line-height:1.45;text-wrap:balance}
 .ver cite{display:block;font-style:normal;font-size:calc(var(--u)*3.9);margin-top:calc(var(--u)*1.6);color:var(--canela-osc)}
+/* vestimenta: cinco tonos pastel */
+.ton.cinco{gap:0;margin-inline:calc(var(--u)*-1)}.ton.cinco button{width:calc(var(--u)*5.9);font-size:calc(var(--u)*1.52)}.ton.cinco img{width:calc(var(--u)*4.7)}
+.v .ton button:nth-child(5) img{transition-delay:.48s,0s}

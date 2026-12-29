@@ -49,7 +49,7 @@ img{display:block;max-width:none}button{font:inherit;color:inherit;border:0;back
 .hero{height:calc(var(--u)*94)}
 .o.marcoF{left:calc(var(--u)*4.5);top:calc(var(--u)*2.4);width:calc(var(--u)*34);z-index:2}
 .foto{position:absolute;left:calc(var(--u)*2.6);top:calc(var(--u)*7);width:calc(var(--u)*28.8);height:calc(var(--u)*39.6);border-radius:calc(var(--u)*8);overflow:hidden;z-index:0}
-.marcoF>img{position:relative;z-index:1}.foto img{width:112%;height:114%;margin:-7% 0 0 -6%;object-fit:cover;object-position:58% 32%;animation:cerca 14s ease-in-out infinite alternate;filter:none}
+.marcoF>img{position:relative;z-index:1}.foto img{width:112%;height:114%;margin:-7% 0 0 -6%;object-fit:cover;object-position:50% 50%;animation:cerca 14s ease-in-out infinite alternate;filter:none}
 @keyframes cerca{from{scale:1}to{scale:1.07}}
 .brillo{position:absolute;inset:0;z-index:2;-webkit-mask:url(marco.webp?v=3) 0 0/100% 100%;mask:url(marco.webp?v=3) 0 0/100% 100%;background:linear-gradient(115deg,transparent 42%,rgba(255,240,205,.75) 50%,transparent 58%) no-repeat;background-size:300% 100%;background-position:calc(var(--s,0)*100%) 0;mix-blend-mode:soft-light}
 #disco{left:calc(var(--u)*25.4);top:calc(var(--u)*55);width:calc(var(--u)*20);height:calc(var(--u)*20);z-index:3;border-radius:50%}
@@ -121,3 +121,5 @@ img{display:block;max-width:none}button{font:inherit;color:inherit;border:0;back
 .cuero{display:flex;flex-direction:column;justify-content:center;padding-bottom:calc(var(--u)*11)}
 .cuero .h{font-size:calc(var(--u)*2.7);margin-top:calc(var(--u)*1.6)}.cuero .l{font-size:calc(var(--u)*2.7);margin-top:calc(var(--u)*1)}.cuero p{font-size:calc(var(--u)*2.1)}
 .cuero .adultos{margin-top:calc(var(--u)*2.4);padding-top:calc(var(--u)*2);border-top:1px solid rgba(255,243,233,.4);max-width:calc(var(--u)*26);font-size:calc(var(--u)*1.95)}
+/* foto de portada: aire sobre la cabeza del novio */
+.foto img{width:104%;height:104%;margin:0 0 0 -2%;transform-origin:50% 0}

@@ -123,3 +123,7 @@ img{display:block;max-width:none}button{font:inherit;color:inherit;border:0;back
 .cuero .adultos{margin-top:calc(var(--u)*2.4);padding-top:calc(var(--u)*2);border-top:1px solid rgba(255,243,233,.4);max-width:calc(var(--u)*26);font-size:calc(var(--u)*1.95)}
 /* foto de portada: aire sobre la cabeza del novio */
 .foto img{width:104%;height:104%;margin:0 0 0 -2%;transform-origin:50% 0}
+/* versículo */
+.ver{padding:calc(var(--u)*2.4) calc(var(--u)*5) calc(var(--u)*5);text-align:center}
+.ver p{font-style:italic;font-size:calc(var(--u)*2.3);line-height:1.45;text-wrap:balance}
+.ver cite{display:block;font-style:normal;font-size:calc(var(--u)*3.9);margin-top:calc(var(--u)*1.6);color:var(--canela-osc)}

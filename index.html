@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es" class="cerrada">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeffer & Virghinia - Invitación de Boda</title>
+<meta name="description" content="Te invitamos a celebrar nuestra boda el 26 de junio de 2027.">
+<meta name="theme-color" content="#8d4e2d">
+<!-- Vista previa al compartir el enlace -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://invitavale.com/Boda-Jeffer-Virghinia/">
+<meta property="og:title" content="Jeffer & Virghinia · ¡Nos casamos!">
+<meta property="og:description" content="26 de junio de 2027 · Te invitamos a celebrar nuestra boda">
+<meta property="og:image" content="https://invitavale.com/Boda-Jeffer-Virghinia/og-portada.jpg?v=1">
+<meta property="og:image:secure_url" content="https://invitavale.com/Boda-Jeffer-Virghinia/og-portada.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_DO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://invitavale.com/Boda-Jeffer-Virghinia/og-portada.jpg?v=1">
+<link rel="preload" as="font" type="font/woff2" href="imperial.woff2" crossorigin>
+<link rel="preload" as="image" href="sobre-frente.webp?v=3">
+<link rel="preload" as="image" href="solapa-out.webp?v=3">
+<link rel="stylesheet" href="regalo-modal.css?v=3">
+<link rel="stylesheet" href="estilo.css?v=4">
+<noscript><style>#entrada{display:none}html.cerrada,html.cerrada body{overflow:auto;height:auto}</style></noscript>
+</head>
+<body data-iv-fecha="2027-06-26T16:00:00-04:00">
+
+<!-- ENTRADA: el sobre se abre y la invitación sale hasta la mitad -->
+<div id="entrada" class="tex">
+  <img class="flor" src="flor-izq.webp?v=3" alt="" style="right:0;top:0;height:38vh;transform:rotate(180deg)">
+  <img class="flor" src="flor-der.webp?v=3" alt="" style="right:0;bottom:0;height:27vh">
+  <div class="esc">
+    <div id="nomE" class="n">Jeffer<br><small>&amp;</small> Virghinia</div>
+    <img id="fondoS" class="pz" src="sobre-fondo.webp?v=3" alt="">
+    <img id="solIn" class="pz" src="solapa-in.webp?v=3" alt="">
+    <div id="clip"><div id="carta"><p>Nuestra boda</p><div class="n" style="margin:.16em 0 .2em">Jeffer &amp;<br>Virghinia</div><p>26 de junio de 2027</p></div></div>
+    <img id="frente" class="pz" src="sobre-frente.webp?v=3" alt="">
+    <div id="solOut"><img class="pz" src="solapa-out.webp?v=3" alt=""><button id="abrir" type="button" aria-label="Abrir la invitación de Jeffer y Virghinia"><img src="sello.webp?v=3" alt=""></button></div>
+    <div id="calE"><img class="cosa mece" src="calas1.webp?v=3" alt="" style="--x:1"></div>
+    <p id="pista">Toca el sello para abrir</p>
+  </div>
+</div>
+
+<main class="pg">
+  <!-- PORTADA -->
+  <section class="hero">
+    <img class="flor" src="flor-der.webp?v=3" alt="" style="right:0;top:6%;width:56%" data-p=".06">
+    <div class="o marcoF pon" style="--r:-3deg"><img src="marco.webp?v=3" alt=""><div class="brillo"></div><div class="foto"><img src="foto0.jpg" alt="Jeffer y Virghinia"></div></div>
+    <button id="disco" class="o pon" type="button" style="--r:40deg;--d:.35s" aria-label="Reproducir o pausar la música"><div class="giro"><img src="disco.webp?v=3" alt=""></div></button>
+    <p class="dale" id="dale">Dale play a nuestra canción</p>
+    <div class="carta" data-p="-.03"><div class="pon" style="--r:4deg;--d:.2s">
+      <p>Tenemos el honor de<br>invitarte a nuestra boda</p>
+      <h1 class="n" style="font-size:3.15em;margin:.24em 0 .3em">Jeffer &amp;<br>Virghinia</h1>
+      <p style="font-size:1.15em">26 de junio de 2027</p><p>San Antonio de Guerra</p>
+    </div></div>
+    <div class="o" style="left:-7%;top:36%;width:33%;z-index:5"><img class="mece d esp" src="calas1.webp?v=3" alt=""></div>
+  </section>
+
+  <!-- INVITADO (solo con el enlace personal del panel) Y CONTEO -->
+  <section class="faltan">
+    <div class="inv" data-iv-solo="personal" hidden>
+      <p>Con mucha alegría invitamos a</p>
+      <div class="n" style="overflow-wrap:anywhere;margin:.12em 0" data-iv="nombre"></div>
+      <p>Hemos reservado <span data-iv="lugares"></span> <span data-iv="para"></span></p>
+    </div>
+    <h2 class="n">Faltan</h2>
+    <div class="cu" role="timer"><div><b id="cd"></b>días</div><div><b id="ch"></b>horas</div><div><b id="cm"></b>minutos</div><div><b id="cs"></b>segundos</div></div>
+    <p><i>para nuestro gran día</i></p>
+  </section>
+
+  <!-- CEREMONIA Y CELEBRACIÓN -->
+  <section class="lug">
+    <img class="flor" src="flor-der.webp?v=3" alt="" style="right:0;top:0;width:56%" data-p=".06">
+    <div class="pon" style="--r:-3deg;position:relative"><div class="cuero">
+      <h2 class="n">Ceremonia<br>y recepción</h2>
+      <p class="h">Sábado, 4:00 p. m.</p><p class="l">Villa Don Oscar</p><p>Mata Vaca, frente a Fafo<br>San Antonio de Guerra</p>
+      <!-- MAPA: al tener el enlace exacto de la villa, quitar este comentario y poner el enlace en href.
+      <a class="b cl" style="text-decoration:none" href="ENLACE" target="_blank" rel="noopener">Cómo llegar</a> -->
+      <p class="adultos"><i>Con mucho cariño, hemos reservado esta celebración solo para adultos.<br>No niños.</i></p>
+    </div>
+    <div class="o" style="right:-4%;bottom:-4%;width:35%"><img class="mece" src="calas1.webp?v=3" alt="" loading="lazy"></div></div>
+  </section>
+
+  <!-- FOTOS -->
+  <section class="gal">
+    <h2 class="n">Nuestro amor</h2>
+    <div id="pila">
+      <figure><img src="foto6.jpg" alt="Foto 1" style="object-position:42% 50%"></figure>
+      <figure><img src="foto1.jpg" alt="Foto 2" style="object-position:56% 50%"></figure>
+      <figure><img src="foto4.jpg" alt="Foto 3" style="object-position:50% 60%"></figure>
+      <figure><img src="foto5.jpg" alt="Foto 4"></figure>
+      <figure><img src="foto2.jpg" alt="Foto 5" style="object-position:44% 50%"></figure>
+      <figure><img src="foto0.jpg" alt="Foto 6" style="object-position:50% 40%"></figure>
+    </div>
+    <div class="pie"><button type="button" id="ant" aria-label="Foto anterior">‹</button><span>Desliza la foto, <span id="num">1</span> de 6</span><button type="button" id="sig" aria-label="Foto siguiente">›</button></div>
+  </section>
+
+  <!-- CÓDIGO DE VESTIMENTA -->
+  <section class="ves">
+    <img class="flor" src="flor-izq.webp?v=3" alt="" style="left:0;bottom:-4%;width:74%" data-p=".05">
+    <div class="pon" style="--r:3deg;position:relative"><div class="encaje">
+      <h2 class="n">Código de<br>vestimenta</h2>
+      <p style="margin-top:.6em;font-size:1.05em">Atuendo formal en estos tonos</p>
+      <div class="ton">
+        <button type="button" data-t="#e3bdb8"><img src="rosa.webp?v=3" alt="">Rosa</button><button type="button" data-t="#eadfce"><img src="beige.webp?v=3" alt="">Beige</button><button type="button" data-t="#c9d2bd"><img src="salvia.webp?v=3" alt="">Salvia</button><button type="button" data-t="#c9a28c"><img src="marron.webp?v=3" alt="">Marrón</button>
+      </div>
+      <p style="margin-bottom:.8em">El blanco es solo para la novia</p>
+      <button class="b" type="button" onclick="openDressCodeModal()">Ver ejemplos</button>
+    </div>
+    <div class="o" style="left:-6%;top:-9%;width:32%"><img class="mece d esp" src="calas1.webp?v=3" alt="" loading="lazy"></div></div>
+  </section>
+
+  <!-- REGALOS -->
+  <section class="reg">
+    <img class="flor" src="flor-der.webp?v=3" alt="" style="right:0;top:-12%;width:52%" data-p=".06">
+    <div class="pol pon" style="left:46%;top:1%;--q:5deg;--r:14deg;--d:.25s;z-index:2"><img src="foto2.jpg" alt="" loading="lazy"></div>
+    <div class="hoja pon" style="--r:-3deg"><div>
+      <h2 class="n" style="text-align:left;padding-left:.2em">Regalos</h2>
+      <p style="margin:.6em 0 .8em;font-size:1.05em">Nuestro regalo es tu presencia. Si aun así deseas hacernos un obsequio, aquí tienes nuestras cuentas.</p>
+      <button class="b" type="button" onclick="openGiftModal()">Datos bancarios</button>
+    </div></div>
+    <img class="llave cosa" src="llave.webp?v=3" alt="" loading="lazy" style="width:29%">
+  </section>
+
+  <!-- CONFIRMACIÓN: la dibuja la administración v2 -->
+  <section class="conf">
+    <div class="mar pon" style="--r:-2deg"><div class="fpanel"></div><div class="arm"><i class="c"></i><i class="t"></i><i class="f"></i></div>
+      <div class="panel">
+        <h2 class="n">¿Nos<br>acompañas?</h2>
+        <p style="margin-top:.7em">Tu respuesta nos ayuda a organizar todo mejor</p>
+        <div id="iv-confirmar" data-gracias="¡Los esperamos!" data-placeholder="Déjanos un mensaje (opcional)"></div>
+        <p style="margin-top:1.1em"><i>Habrá sorpresas,<br>no llegues tarde</i></p>
+      </div>
+      <div class="o" style="right:-4%;bottom:-1%;width:36%;z-index:3;pointer-events:none"><img class="mece" src="calas1.webp?v=3" alt="" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="fin tex">
+    <img class="flor mece" src="flor-izq.webp?v=3" alt="" style="left:0;bottom:0;width:50%"><img class="flor mece d" src="flor-der.webp?v=3" alt="" style="right:0;bottom:0;width:38%">
+    <div class="n" style="position:relative;font-size:3.7em">Jeffer &amp; Virghinia</div><p style="position:relative;font-size:1.22em;margin-top:.4em">26 de junio de 2027</p>
+  </section>
+</main>
+
+<button id="mini" type="button" aria-label="Reproducir o pausar la música"><div class="giro"><img src="disco.webp?v=3" alt=""></div></button>
+<audio id="audio" src="musica.mp3" preload="auto" loop playsinline></audio>
+
+<script src="regalo-modal.js?v=4"></script>
+<script src="invitacion.js?v=4"></script>
+<script src="https://invitavale.com/Administraci-n/v2/assets/invitacion.js" defer></script>
+</body>
+</html>
